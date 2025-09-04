@@ -18,35 +18,35 @@ A web-based tool for processing HTML asset reports and converting them into stru
 ##  Installation
 
 1. **Clone or download the project**
-   `ash
+   `
    git clone <repository-url>
    cd "Asset Management Tool Using Python"
    `
 
 2. **Create a virtual environment (recommended)**
-   `ash
+   `
    python -m venv env
    `
 
 3. **Activate the virtual environment**
    - **Windows:**
-     `ash
+     `
      env\Scripts\activate
      `
    - **macOS/Linux:**
-     `ash
+     `
      source env/bin/activate
      `
 
 4. **Install dependencies**
-   `ash
+   `
    pip install -r requirements.txt
    `
 
 ##  Usage
 
 1. **Start the application**
-   `ash
+   `
    python app.py
    `
 
