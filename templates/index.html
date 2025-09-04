@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Processor</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #71b7e6, #9b59b6);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            color: #fff;
+        }
+        .container {
+            text-align: center;
+        }
+        input[type="file"] {
+            margin: 10px 0;
+        }
+        button {
+            padding: 10px 20px;
+            background: #3498db;
+            border: none;
+            border-radius: 5px;
+            color: #fff;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #2980b9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Process HTML and CSV Files</h1>
+        <form id="uploadForm" action="/download" method="post" class="form-box" enctype="multipart/form-data">
+            <div class="input-box" >
+                <label for="htmlFile" class="filelab"><i class="fa-solid fa-file-import"></i></label>
+                <input type="file" class="file" id="htmlFile" name="file" accept=".html, .htm" multiple>
+                <label for="htmlFile" style="cursor: pointer;">Click Here to Upload the html Files </label>
+            </div>
+            <!-- <input type="file" id="csvFile" accept=".csv"> -->
+            <button type="submit">Process Files</button>
+        </form>
+        <div id="result"></div>
+    </div>
+
+   </body>
+   </html>
